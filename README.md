@@ -37,7 +37,6 @@ AI| Threat analysis
 Git & GitHub| Version control
 
 📂 Project Structure
-
 AI-Cybersecurity-Threat-Intelligence-Agent/
 │
 ├── data/
@@ -45,22 +44,25 @@ AI-Cybersecurity-Threat-Intelligence-Agent/
 │   └── sample_threat_report.txt
 │
 ├── reports/
+├── tests/
 │
 ├── threatintel/
-│   ├── feed.py
 │   ├── agent.py
 │   ├── config.py
-│   ├── llm.py
+│   ├── db.py
 │   ├── enrichment.py
-│   └── ...
+│   ├── feeds.py
+│   ├── llm.py
+│   ├── log_analyzer.py
+│   └── web.py
 │
-├── .vscode/
-├── app.py
+├── main.py
+├── web_app.py
 ├── requirements.txt
+├── threatintel.yaml
 ├── README.md
 └── .gitignore
 
-Note: Update the structure to match your final project files.
 
 ⚙️ Installation & Setup
 
