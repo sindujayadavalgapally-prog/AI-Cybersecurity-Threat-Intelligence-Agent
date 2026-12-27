@@ -33,7 +33,7 @@ Streamlit| Web application
 Machine Learning| Threat classification
 Pandas| Data processing
 AI| Threat analysis
-JSON| Threat intelligence data
+| Threat intelligence data
 Git & GitHub| Version control
 
 📂 Project Structure
@@ -90,9 +90,6 @@ pip install -r requirements.txt
 
 streamlit run app.py
 
-Open your browser:
-
-http://localhost:8501
 
 🔐 Security
 
